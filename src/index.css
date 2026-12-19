@@ -1,0 +1,54 @@
+@import 'tailwindcss';
+
+/* Design tokens — "Hustlyspace / dark tokens" variable set from the Figma file */
+@theme {
+  --color-white: #f8f8f8;
+  --color-black: #0b0b0b;
+  --color-bg: #0a0a0a;
+  --color-bar: #101010;
+  --color-surface: #171717;
+  --color-surface2: #202124;
+  --color-line: #323438;
+  --color-text: #f5f5f5;
+  --color-muted: #a3a3a3;
+  --color-pink: #ee4686;
+  --color-green: #62cf8d;
+  --color-green-bg: #183b29;
+  --color-purple: #a9a0f2;
+  --color-purple-bg: #25213b;
+  --color-amber: #e8bd70;
+  --color-amber-bg: #3a2d1c;
+  --color-blue-bg: #182c3e;
+
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Manrope', 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-bg text-text font-sans antialiased;
+    font-size: 14px;
+    line-height: 1.35;
+  }
+  button {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-purple);
+    outline-offset: 2px;
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
